@@ -164,3 +164,7 @@ MAILERS = {
     },
 }
 
+CORS_ALLOWED_ORIGINS = [
+    "https://agentsnap-frontend.onrender.com",
+]
+
